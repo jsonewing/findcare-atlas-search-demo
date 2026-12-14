@@ -1,3 +1,6 @@
+<img width="1670" height="1213" alt="image" src="https://github.com/user-attachments/assets/5192f061-0b70-40ea-9cec-597e2d15f954" />
+
+
 # FindCare Atlas Search Demo
 
 This demo shows how MongoDB Atlas can centralize a healthcare search experience like a FindCare portal. One provider document supports Atlas Search full-text relevance, Atlas Vector Search semantic retrieval, hybrid search with `$rankFusion`, and optional Voyage reranking.
